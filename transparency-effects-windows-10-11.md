@@ -30,7 +30,7 @@ transparency effects windows 10/11
 
 ![Screenshot 2024-05-31 123519](https://github.com/guest82644/transparencyeffectswindows/assets/164125325/04dad7c3-48a1-44ba-98a7-98c274ac5450)
 
-6. "dwm.exe" here end task  "Task manager" restart
+6. "dwm.exe" here end task  "Task manager" restart key "Ctrl+shift+del"
 
 ![Screenshot 2024-05-31 123604](https://github.com/guest82644/transparencyeffectswindows/assets/164125325/ef611773-99fc-4aed-b370-30a0260145cd)
 
